@@ -21,7 +21,7 @@ export default function Home() {
 <div
           className="w-full h-full bg-cover bg-center"
           style={{
-            backgroundImage: "url('/image/background.png')",
+            backgroundImage: "url('/image/background.webp')",
           }}
         />
         {/* オーバーレイ */}
