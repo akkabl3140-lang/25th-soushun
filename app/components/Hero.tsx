@@ -1,21 +1,10 @@
-import hero from '@/public/image/hero.png';
 import Image from "next/image";
-import sakaue from '@/public/image/sakaue.png';
-import all from '@/public/image/all.png';
+import all from '@/public/image/all.webp';
 import { kaisei, mincho } from '@/app/fonts';
 
 export function Hero() {
   return (
     <div id="home" className="relative h-screen overflow-hidden">
-      {/* <div className="absolute inset-0 z-0">
-        <Image
-          src={hero}
-          alt=""
-          fill
-          className="object-cover scale-110 blur-xl opacity-70"
-          priority
-        />
-      </div> */}
 
       {/* 前景：メイン画像 */}
       <div className="absolute inset-0 flex items-center justify-center ">
@@ -26,46 +15,6 @@ export function Hero() {
           priority
         />
       </div>
-      {/* <div className="absolute top-0 left-0 right-0 z-10 overflow-hidden">
-  <Image
-    src={all}
-    alt="演奏者"
-    className=" object-contain opacity-60"
-    // priority
-  />
-</div> */}
-      {/* <div className="absolute top-0 left-0 right-0 z-10 overflow-hidden">
-  <Image
-    src={azu}
-    alt="演奏者"
-    className=" object-contain opacity-60"
-    // priority
-  />
-</div>
-<div className="absolute top-0 left-0 right-0 z-10 overflow-hidden">
-  <Image
-    src={hachi}
-    alt="演奏者"
-    className=" object-contain opacity-60"
-    // priority
-  />
-</div>
-<div className="absolute top-0 left-0 right-0 z-10 overflow-hidden">
-  <Image
-    src={potta}
-    alt="演奏者"
-    className=" object-contain opacity-60"
-    // priority
-  />
-</div>
-<div className="absolute top-0 left-0 right-0 z-10 overflow-hidden">
-  <Image
-    src={ao}
-    alt="演奏者"
-    className=" object-contain opacity-60"
-    // priority
-  />
-</div> */}
 
       {/* テキストコンテンツ */}
       <div className="relative z-20 h-full flex flex-col items-center px-4 text-white">
